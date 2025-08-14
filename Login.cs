@@ -8,7 +8,7 @@ namespace AnytimeMailbox.Pages
     public class Login
     {
         private IWebDriver driver;
-        private static readonly ILog log = LogManager.GetLogger(typeof(Login));
+        private static readonly ILog log = LogManager.GetLogger(typeof(Login)); // sets up logger for this Login class
 
         // Locators
 

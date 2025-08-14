@@ -8,7 +8,7 @@ namespace AnytimeMailbox.Pages
     public class Locations
     {
         private IWebDriver driver;
-        private static readonly ILog log = LogManager.GetLogger(typeof(Login));
+        private static readonly ILog log = LogManager.GetLogger(typeof(Locations)); // sets up logger for this Locations class
 
         // Locators
         private By addressSearch = By.Id("lookup");
